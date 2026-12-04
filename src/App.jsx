@@ -23,16 +23,22 @@ function App() {
           </div>
         </div>
 
+        <div className="row mt-4">
+          <div className="col-12 text-center">
+            <h2>Projecten</h2>
+          </div>
+        </div>
+
         <div className="row align-items-center justify-content-center">
-          <div className="col-4">
+          <div className="col-4 text-center">
             <p>project 1</p>
 
           </div>
-          <div className="col-4">
+          <div className="col-4 text-center">
             <p>project 2</p>
 
           </div>
-          <div className="col-4">
+          <div className="col-4 text-center">
             <p>project 3</p>
 
           </div>
@@ -44,7 +50,7 @@ function App() {
 
       </div>
     </>
-   
+
   )
 }
 
