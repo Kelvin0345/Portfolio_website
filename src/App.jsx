@@ -24,7 +24,18 @@ function App() {
         </div>
 
         <div className="row align-items-center justify-content-center">
-          <div className="col-4"></div>
+          <div className="col-4">
+            <p>project 1</p>
+
+          </div>
+          <div className="col-4">
+            <p>project 2</p>
+
+          </div>
+          <div className="col-4">
+            <p>project 3</p>
+
+          </div>
         </div>
 
 
