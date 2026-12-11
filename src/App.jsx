@@ -26,7 +26,7 @@ function App() {
           <div className="col-12">
             <div className="portfolio-card text-center">
               <h2>About me</h2>
-              <p>Hallo ik ben Kelvin Filliang ik ben</p>
+              <p>Ik ben Kelvin, een software developer in opleiding met interesse in het bouwen van websites en applicaties.</p>
             </div>
           </div>
         </div>
@@ -59,11 +59,12 @@ function App() {
           </div>
         </div>
 
-        {/* Werkervaring */}
+        {/* Werkervaring en opleidingen */ }
         <div className="row g-3 mt-4">
           <div className="col-12 col-md-6">
             <div className="portfolio-card text-center">
               <h2>Werkervaring</h2>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima porro quasi illum, obcaecati reprehenderit velit officiis officia blanditiis nemo laudantium necessitatibus eius, cum quibusdam hic maiores, possimus corporis accusamus ad?</p>
             </div>
           </div>
 
@@ -77,17 +78,28 @@ function App() {
 
         {/* Skills */}
         <div className="row g-3 mt-4 justify-content-center">
-          <div className="col-12 col-md-2">
+          <div className="col-12 col-md-3">
             <div className="portfolio-card text-center">
               <h2>Skills</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat nesciunt, voluptate repellat temporibus dolores eaque doloremque quae, excepturi error atque, asperiores praesentium esse quasi tenetur minus incidunt repudiandae ipsa enim?</p>
             </div>
           </div>
 
-          <div className="col-12 col-md-8">
+          <div className="col-12 col-md-9">
             <div className="portfolio-card text-center">
-              <p>dddd</p>
+              <h2>ssss</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus amet possimus soluta repudiandae aspernatur ratione debitis reiciendis ea totam accusantium excepturi omnis a deserunt maiores, pariatur placeat suscipit provident blanditiis!</p>
             </div>
           </div>
+        </div>
+
+        <div className="row g-3 mt-4 justify-content-center">
+          <div className="col-12">
+            <div className="portfolio-card text-center">
+
+            </div>
+          </div>
+
         </div>
 
       </div>
