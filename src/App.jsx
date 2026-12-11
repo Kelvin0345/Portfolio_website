@@ -4,7 +4,6 @@ function App() {
   return (
     <>
       <div className="container">
-
         {/* Header */}
         <div className="row g-3">
           <div className="col-12 col-md-7">
@@ -96,6 +95,8 @@ function App() {
         <div className="row g-3 mt-4 justify-content-center">
           <div className="col-12">
             <div className="portfolio-card text-center">
+              <h2>Contact</h2>
+              <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Similique placeat ipsum ad quibusdam? Voluptatibus optio eius, non molestias nihil dolorem illum dolore doloremque magni repellat temporibus eveniet, deleniti, recusandae alias?</p>
 
             </div>
           </div>
