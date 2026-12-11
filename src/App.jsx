@@ -44,6 +44,16 @@ function App() {
           </div>
         </div>
 
+        <div className="row align-items-center justify-content-center">
+          <div className="col-6 text-center">
+            <p>WerkErvaring</p>
+          </div>
+          <div className="col-6 text-center">
+            <p>Drukkerij Mooi 2025-2026 stage</p>
+          </div>
+
+        </div>
+
 
 
 
