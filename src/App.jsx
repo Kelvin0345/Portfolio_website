@@ -18,7 +18,7 @@ function App() {
         <div className="row align-items-center justify-content-center">
           <div className="col-12 text-center">
             <strong>About me</strong>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore labore, sequi aut nulla harum laborum deleniti quas, placeat omnis soluta ea eos, ipsum saepe! Quis quos voluptate repellendus reiciendis earum.</p>
+            <p>Hallo ik ben Kelvin Filliang ik ben</p>
 
           </div>
         </div>
