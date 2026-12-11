@@ -3,6 +3,23 @@ import './App.css'
 function App() {
   return (
     <>
+      <nav className="navigatie">
+        <div className="nav-container">
+          <a className="logo" href="#home">
+            QE
+          </a>
+
+          <div className="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">Over mij</a>
+            <a href="#projecten">Projecten</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </nav>
+
+
       <div className="container">
         {/* Header */}
         <div className="row g-3">
@@ -41,24 +58,27 @@ function App() {
         <div className="row g-3">
           <div className="col-12 col-md-4">
             <div className="portfolio-card project-card">
-              <p>Project 1</p>
+              <h2>project 1</h2>
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus repudiandae illo fuga reprehenderit nisi soluta. Beatae laborum iure harum iste voluptates asperiores! Molestias quo velit possimus? Perferendis minima nostrum incidunt.</p>
             </div>
           </div>
 
           <div className="col-12 col-md-4">
             <div className="portfolio-card project-card">
-              <p>Project 2</p>
+              <h2>project2</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus quam autem enim maiores vitae, corporis soluta eius necessitatibus quis eveniet sapiente distinctio, eum, commodi cum. Molestiae quia reprehenderit soluta modi!</p>
             </div>
           </div>
 
           <div className="col-12 col-md-4">
             <div className="portfolio-card project-card">
-              <p>Project 3</p>
+              <h2>project 3</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo perferendis et ipsum ut. Quaerat quam doloremque dolore nihil, sint aut aspernatur numquam placeat quasi culpa recusandae provident alias harum voluptatem.</p>
             </div>
           </div>
         </div>
 
-        {/* Werkervaring en opleidingen */ }
+        {/* Werkervaring en opleidingen */}
         <div className="row g-3 mt-4">
           <div className="col-12 col-md-6">
             <div className="portfolio-card text-center">
@@ -102,8 +122,26 @@ function App() {
           </div>
 
         </div>
-
       </div>
+
+      <footer className="footer" id="contact">
+        <h3>Kelvin Filliang</h3>
+
+        <p>Leerling software developer</p>
+
+        <div className="footer-links">
+          <a href="https://github.com/">GitHub</a>
+          <a href="https://linkedin.com/">LinkedIn</a>
+          <a href="mailto:jouw@email.nl">E-mail</a>
+        </div>
+
+        <hr />
+
+        <p className="copyright">
+          © {new Date().getFullYear()} Kelvin Filliang
+        </p>
+      </footer>
+
     </>
 
   )
