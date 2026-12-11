@@ -4,59 +4,91 @@ function App() {
   return (
     <>
       <div className="container">
-        <div className="row align-items-center justify-content-center">
-          <div className="col-7">
-            <p>Kelvin filliang</p>
-            <p>Leerling software developer</p>
 
+        {/* Header */}
+        <div className="row g-3">
+          <div className="col-12 col-md-7">
+            <div className="portfolio-card">
+              <p className="naam">Kelvin Filliang</p>
+              <p className="ondertitel">Leerling software developer</p>
+            </div>
           </div>
-          <div className="col-5">
-            <p>Portfolio</p>
-          </div>
-        </div>
 
-        <div className="row align-items-center justify-content-center">
-          <div className="col-12 text-center">
-            <strong>About me</strong>
-            <p>Hallo ik ben Kelvin Filliang ik ben</p>
-
+          <div className="col-12 col-md-5">
+            <div className="portfolio-card text-center">
+              <p className="portfolio-titel">Portfolio</p>
+            </div>
           </div>
         </div>
 
+        {/* About me */}
+        <div className="row g-3 mt-4">
+          <div className="col-12">
+            <div className="portfolio-card text-center">
+              <h2>About me</h2>
+              <p>Hallo ik ben Kelvin Filliang ik ben</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Projecten titel */}
         <div className="row mt-4">
           <div className="col-12 text-center">
             <h2>Projecten</h2>
           </div>
         </div>
 
-        <div className="row align-items-center justify-content-center">
-          <div className="col-4 text-center">
-            <p>project 1</p>
-
+        {/* Projecten */}
+        <div className="row g-3">
+          <div className="col-12 col-md-4">
+            <div className="portfolio-card project-card">
+              <p>Project 1</p>
+            </div>
           </div>
-          <div className="col-4 text-center">
-            <p>project 2</p>
 
+          <div className="col-12 col-md-4">
+            <div className="portfolio-card project-card">
+              <p>Project 2</p>
+            </div>
           </div>
-          <div className="col-4 text-center">
-            <p>project 3</p>
 
+          <div className="col-12 col-md-4">
+            <div className="portfolio-card project-card">
+              <p>Project 3</p>
+            </div>
           </div>
         </div>
 
-        <div className="row align-items-center justify-content-center">
-          <div className="col-6 text-center">
-            <p>WerkErvaring</p>
-          </div>
-          <div className="col-6 text-center">
-            <p>Drukkerij Mooi 2025-2026 stage</p>
+        {/* Werkervaring */}
+        <div className="row g-3 mt-4">
+          <div className="col-12 col-md-6">
+            <div className="portfolio-card text-center">
+              <h2>Werkervaring</h2>
+            </div>
           </div>
 
+          <div className="col-12 col-md-6">
+            <div className="portfolio-card text-center">
+              <h3>Drukkerij Mooi</h3>
+              <p>2025-2026 stage</p>
+            </div>
+          </div>
         </div>
 
+        {/* Skills */}
+        <div className="row g-3 mt-4 justify-content-center">
+          <div className="col-12 col-md-2">
+            <div className="portfolio-card text-center">
+              <h2>Skills</h2>
+            </div>
+          </div>
 
-
-
+          <div className="col-12 col-md-8">
+            <div className="portfolio-card text-center">
+              <p>dddd</p>
+            </div>
+          </div>
+        </div>
 
       </div>
     </>
